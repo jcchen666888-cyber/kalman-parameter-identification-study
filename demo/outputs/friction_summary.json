@@ -1,0 +1,9 @@
+{
+  "state_definition": "[vehicle_speed, road_friction_coefficient]",
+  "mass_is_estimated": false,
+  "friction_rmse_steady_regions": 0.012540277776974688,
+  "friction_final_true": 0.35,
+  "friction_final_estimate": 0.35214973280796596,
+  "friction_final_95ci_low": 0.31638198205108015,
+  "friction_final_95ci_high": 0.3879174835648518
+}

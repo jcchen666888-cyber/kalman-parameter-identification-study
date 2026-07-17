@@ -1,0 +1,11 @@
+{
+  "state_definition": "inverse_vehicle_mass",
+  "road_friction_is_estimated": false,
+  "mass_rmse_after_10s_kg": 2.069100821894993,
+  "mass_true_kg": 1820.0,
+  "mass_final_estimate_kg": 1822.9879399403226,
+  "mass_final_95ci_low_kg": 1808.0092294286958,
+  "mass_final_95ci_high_kg": 1837.9666504519494,
+  "mass_mean_nis_after_10s": 0.47900319492393434,
+  "mass_final_cumulative_information": 196461555330.57898
+}
